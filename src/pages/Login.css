@@ -1,0 +1,147 @@
+/* Container styling */
+.login-container {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Left side (form) */
+.login-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background-color: #fff;
+}
+
+.login-form h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #161513;
+}
+
+.login-form p {
+  margin: 5px 0 20px;
+  color: #818682;
+}
+
+/* Form */
+form {
+  width: 100%;
+  max-width: 300px;
+}
+
+form label {
+  font-size: 14px;
+  color: #161513;
+  margin-bottom: 5px;
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form input:focus {
+  border-color: #379e70;
+}
+
+/* Options (Remember + Forgot Password) */
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin-bottom: 20px;
+  color: #379e70;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #379e70;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.checkbox-label:hover {
+  color: #161513;
+}
+
+.checkbox-label input {
+  margin: 0;
+  vertical-align: middle;
+}
+
+.options a {
+  color: #379e70;
+  text-decoration: none;
+}
+
+.options a:hover {
+  text-decoration: underline;
+  color: #161513;
+}
+
+/* LOGIN BUTTON (NEGRU -> VERDE) */
+.sign-in {
+  background-color: #161513; /* Negru */
+  color: #fff;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.sign-in:hover {
+  background-color: #379e70; /* Verde la hover */
+  color: #fff;
+}
+
+/* Create account section */
+.create-account {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #161513;
+  text-align: center;
+}
+
+.create-btn {
+  margin-top: 10px;
+  width: 100%;
+  max-width: 300px;
+  padding: 10px;
+  background-color: #fff;
+  border: 1px solid #379e70;
+  color: #379e70;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.create-btn:hover {
+  background-color: #379e70;
+  color: #fff;
+  border-color: #379e70;
+}
+
+/* Eroare la login */
+.error-message {
+  color: #ff4d4f;
+  background-color: #ffeaea;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ff4d4f;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 14px;
+}

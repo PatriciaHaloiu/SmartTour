@@ -1,0 +1,190 @@
+/* Container styling */
+.login-container {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Left side (form) */
+.login-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background-color: #fff;
+}
+
+.login-form h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #161513;
+}
+
+.login-form p {
+  margin: 5px 0 20px;
+  color: #818682;
+}
+
+/* Form styling */
+form {
+  width: 100%;
+  max-width: 300px;
+}
+
+form label {
+  font-size: 14px;
+  color: #161513;
+  margin-bottom: 5px;
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form input:focus {
+  border-color: #379e70;
+}
+
+/* Options (Remember + Forgot Password) */
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin-bottom: 20px;
+  color: #379e70;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #379e70;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.checkbox-label:hover {
+  color: #161513;
+}
+
+.checkbox-label input {
+  margin: 0;
+  vertical-align: middle;
+}
+
+.options a {
+  color: #379e70;
+  text-decoration: none;
+}
+
+.options a:hover {
+  text-decoration: underline;
+  color: #161513;
+}
+
+/* LOGIN & REGISTER BUTTON (Negru → Verde la hover) */
+.sign-in {
+  background-color: #161513; /* Negru */
+  color: #fff;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.sign-in:hover {
+  background-color: #379e70; /* Verde la hover */
+  color: #fff;
+}
+
+/* Create account section (Link button) */
+.create-account {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #161513;
+  text-align: center;
+}
+
+.create-btn {
+  margin-top: 10px;
+  width: 100%;
+  max-width: 300px;
+  padding: 10px;
+  background-color: #fff;
+  border: 1px solid #379e70;
+  color: #379e70;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.create-btn:hover {
+  background-color: #379e70;
+  color: #fff;
+  border-color: #379e70;
+}
+
+/* Success & Error Messages */
+.success-message {
+  color: #28a745;
+  background-color: #e6ffe9;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #28a745;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.error-message {
+  color: #ff4d4f;
+  background-color: #ffeaea;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ff4d4f;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Right side (image) */
+.login-image {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5f5f5;
+}
+
+.login-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-text {
+  position: absolute;
+  text-align: center;
+  color: #161513;
+  max-width: 300px;
+}
+
+.image-text h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.image-text p {
+  font-size: 14px;
+}

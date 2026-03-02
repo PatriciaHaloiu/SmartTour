@@ -1,0 +1,69 @@
+body, html {
+  margin: 0;
+  padding: 0;
+}
+
+.romania-map-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+.romania-map {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+.romania-map svg {
+  width: 600px;
+  display: block;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+
+
+.county {
+  fill: #6f9c76;
+  stroke: white;
+  stroke-width: 2;
+  cursor: pointer;
+  transition: fill 0.3s;
+}
+
+.county:hover {
+  fill: #4e7a5a;
+}
+
+.county-label {
+  fill: white;
+  font-size: 14px;
+  font-weight: bold;
+  pointer-events: none;
+}
+
+.locality-dropdown {
+  margin-top: 10px;
+  background: #f2f2f2;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 300px;
+}
+
+.locality-dropdown ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.locality-dropdown li {
+  cursor: pointer;
+  padding: 0.25rem 0;
+}
+
+.svg-map path {
+  transition: fill 0.3s ease;
+  stroke: white;
+  stroke-width: 1;
+}

@@ -1,0 +1,132 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-left,
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.logo-img {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #3eaf7c;
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+  cursor: pointer;
+}
+
+.dropdown-title {
+  font-weight: 500;
+  color: #3eaf7c;
+  transition: color 0.3s ease;
+}
+
+.dropdown:hover .dropdown-title {
+  color: #333;
+}
+
+.dropdown-content {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: white;
+  border-radius: 12px;
+  padding: 16px 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+  min-width: 200px;
+}
+
+.dropdown-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.dropdown-column a {
+  color: #333;
+  font-size: 15px;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color 0.3s ease;
+}
+
+.dropdown-column a:hover {
+  color: #3eaf7c;
+}
+
+/* Butoane */
+.btn-login {
+  font-weight: 500;
+  color: #3eaf7c;
+}
+
+.btn-outline,
+.btn-filled {
+  padding: 8px 20px;
+  border-radius: 999px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+/* Outline */
+.btn-outline {
+  background: #e0f1ec;
+  color: #3eaf7c;
+}
+
+.btn-outline:hover {
+  color: #2b8e67;
+  background: #d1e9e0;
+  box-shadow: 0 8px 20px rgba(62, 175, 124, 0.2);
+  transform: translateY(-1px);
+}
+
+/* Filled - pentru buton clasic */
+.btn-filled {
+  background: #3eaf7c;
+  color: white;
+}
+
+/* Filled - pentru LINK cu clasa .btn-filled */
+.navbar a.btn-filled {
+  background: #3eaf7c;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 999px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.navbar a.btn-filled:hover {
+  color: white;
+  background: #379e70;
+  box-shadow: 0 8px 20px rgba(62, 175, 124, 0.4);
+  transform: translateY(-1px);
+}

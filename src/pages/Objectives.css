@@ -1,0 +1,167 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.objectives-page {
+  padding: 2rem 1rem;
+}
+
+/* HERO SECTION */
+.hero-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  flex-wrap: wrap;
+}
+
+/* pătratul verde din spate */
+.hero-box {
+  position: relative;
+  width: fit-content;
+}
+
+.hero-box::before {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 100%;
+  height: 100%;
+  background-color: #3eaf7c;
+  border-radius: 8px;
+  z-index: 0;
+}
+
+.hero-image-wrapper {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-image {
+  width: 350px;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+/* textul din dreapta imaginii */
+.hero-content {
+  max-width: 500px;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  font-size: 1rem;
+  color: #374151;
+}
+
+.hero-subtitle a {
+  color: #3eaf7c;
+  text-decoration: underline;
+  margin-left: 4px;
+}
+
+
+/* CATEGORII */
+.categories-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+
+.categories-container h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.categories-container p {
+  color:rgb(107, 128, 111);
+  margin-bottom: 1.5rem;
+}
+
+.categories-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.category-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  border: 1px solid #d1d5db;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #1f2937;
+  background-color: white;
+  transition: all 0.2s ease;
+}
+
+.category-button:hover {
+  background-color: #f3f4f6;
+}
+
+.category-button span:last-child {
+  color: #6b7280;
+}
+
+.category-button.active {
+  background-color: #dbeafe;
+  border-color: #3eaf7c;
+  color: #3eaf7c;
+}
+
+.button-see-all {
+  margin-left: auto;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  border: 1px solid #000;
+  font-size: 0.875rem;
+  font-weight: 500;
+  background-color: white;
+  cursor: pointer;
+}
+
+.button-see-all:hover {
+  background-color: #f3f4f6;
+}
+
+/* Buton accentuat în text */
+.highlight-button {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 4px 12px;
+  border: 2px solid #3eaf7c;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #3eaf7c;
+  background-color: transparent;
+  text-decoration: none;
+  line-height: 1.8;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.highlight-button:hover {
+  background-color: #3eaf7c;
+  color: white;
+  text-decoration: none;
+}
+
+

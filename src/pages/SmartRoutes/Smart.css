@@ -1,0 +1,54 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  overflow-y: auto; /* ✅ Permite scroll vertical */
+}
+
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background: #f5f5f5;
+  padding: 20px;
+}
+
+.map-container {
+  flex-grow: 1;
+  height: 100%;
+}
+.poi-marker {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: red; /* mai vizibil decât albastru */
+  cursor: pointer;
+}
+
+.sidebar {
+  padding: 16px;
+  background-color: #f3f3f3;
+  width: 200px;
+}
+
+.sidebar button {
+  display: block;
+  margin: 5px 0;
+  padding: 8px;
+  width: 100%;
+  cursor: pointer;
+  border: none;
+  background: #e0e0e0;
+}
+
+.sidebar button.active {
+  background: #0074D9;
+  color: white;
+}
